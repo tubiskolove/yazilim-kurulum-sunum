@@ -8,7 +8,7 @@ CSS ile sayfadaki kutuları ve öğeleri düzenli bir şekilde yan yana veya alt
 
 ## İlişkili Notlar
 - [[Kutu-Modeli]]
-- [[Responsive-Tasarım]]
+- [[Responsive-Tasarim]]
 - [[CSS-Temelleri]]
 
 #kavram #css 

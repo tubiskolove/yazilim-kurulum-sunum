@@ -6,4 +6,4 @@ Css, HTML ile oluşturulan sayfanın renk, yazı tipi, boşluk ve yerleşim benz
 - [[Kutu-Modeli]]
 - [[Responsive-Tasarim]]
 
-#temel 
+#temel #kavram 

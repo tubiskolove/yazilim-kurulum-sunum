@@ -8,4 +8,4 @@ Başlık, paragraf, liste ve bağlantıların tarayıcıda hangi anlam ve sıray
 - [[Css-Temelleri]]
 - [[Semantik-HTML]]
 
-#temel
+#temel #kavram #HTML

@@ -11,4 +11,4 @@ HTML iskelet ve CSS tasarım ise, JavaScript web sayfasına etkileşim ve hareke
 - [[CSS-Temelleri]]
 - [[DOM-Yapisi]]
 
-#kavram #javascript #web-gelistirme
+#kavram #javascript #temel 

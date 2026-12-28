@@ -5,4 +5,4 @@ Semantik HTML, sayfadaki bölümleri sadece görünümüne göre değil, anlamı
 - [[HTML-Temelleri]]
 - [[Responsive-Tasarim]]  
   
-#temel 
+#temel #HTML #kavram 

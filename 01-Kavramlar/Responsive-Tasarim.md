@@ -2,3 +2,6 @@ Responsive tasarım, bir web sayfasının ***telefon, tabelt, bilgisayar*** gibi
 
 ## İlişkili Notlar 
 - [[CSS-Temelleri]]
+  
+  
+  #kavram #temel 

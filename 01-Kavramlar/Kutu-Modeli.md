@@ -3,4 +3,4 @@ Css'te her HTML elemanı bir kutu olarak düşünülür. Bu kutu ***içerik, iç
 ## İlişkili Notlar
 - [[CSS-Temelleri]]
   
-#temel 
+#temel #kavram 

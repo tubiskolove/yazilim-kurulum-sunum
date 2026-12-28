@@ -9,4 +9,4 @@ JavaScript, doğrudan HTML dosyasını değil bu ağaç yapısını kullanarak s
 - [[Semantik-HTML]]
 - [[JavaScript-Temelleri]]
 
-#kavram #javascript #web-gelistirme
+#kavram #javascript 
